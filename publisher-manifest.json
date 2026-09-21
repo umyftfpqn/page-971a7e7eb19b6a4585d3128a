@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "aa53e7d999fc6b869fa3feec",
+  "owner": "umyftfpqn",
+  "repo": "page-971a7e7eb19b6a4585d3128a",
+  "title": "梦兰网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "971a7e7eb19b6a4585d3128a",
+      "a": "梦兰网络",
+      "b": "2027官方最新地址导航",
+      "entity": "梦兰网络",
+      "brand": "梦兰网络",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "df55cdaeede1815755068b0d4d99b05bd35f04e3cc5ce63bbe927507c8c94689",
+      "content": {
+        "primary_entity": "梦兰网络",
+        "keyword1": "梦兰网络",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选取客户端，Windows、macOS、Android、iOS 与路由器均有对应配置文档。",
+          "AI_CLIENTS_TITLE": "客户端按设备选",
+          "AI_CLOSING_TEXT": "选好套餐后即可按客户端文档导入订阅，开始稳定加速。",
+          "AI_CLOSING_TITLE": "订阅梦兰网络开始加速",
+          "AI_DESCRIPTION": "，专注海外网络加速，提供基础版、旗舰版、团队版三档套餐，覆盖 3 至 20 台设备同时在线，流量从每月 100GB 到 1000GB，支持流媒体解锁与 IPLC 专线游戏优化，按年付更省。",
+          "AI_FEATURES_INTRO": "从套餐、设备与周期三个角度快速了解梦兰网络加速器。",
+          "AI_FEATURES_TITLE": "选择前先看这三点",
+          "AI_FEATURE_TEXT_1": "基础版适合 1 至 3 台设备，每月 100GB 流量，按年付 ¥150。",
+          "AI_FEATURE_TEXT_2": "旗舰版覆盖 5 台设备，含 IPLC 专线与优先工单，月付 ¥35。",
+          "AI_FEATURE_TEXT_3": "团队版支持 20 台设备与定制路由，每月 1000GB，月付 ¥85。",
+          "AI_FEATURE_TITLE_1": "套餐按流量选",
+          "AI_FEATURE_TITLE_2": "设备数要匹配",
+          "AI_FEATURE_TITLE_3": "周期决定单价",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到订阅配置的流程。",
+          "AI_GUIDE_TITLE": "使用流程三步走",
+          "AI_HERO_INTRO": "梦兰网络提供海外网络加速服务，三档套餐覆盖个人到团队场景，按在线设备数与月流量区分，可按月或按年订阅，兼顾流媒体解锁与游戏加速。",
+          "AI_HERO_SUBTITLE": "海外加速，套餐分档更灵活",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 到 20 台设备",
+          "AI_HIGHLIGHT_2": "月流量 100GB 至 1000GB",
+          "AI_HIGHLIGHT_3": "支持流媒体解锁与 IPLC 专线",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别为 ¥150、¥350、¥850，设备数与流量依次提升。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据常用设备数量与月流量需求，在基础版、旗舰版、团队版之间选择合适档位。",
+          "AI_STEP_TEXT_2": "确认设备系统与套餐支持的同时在线设备数，核对流媒体或游戏加速的适配要求。",
+          "AI_STEP_TEXT_3": "依照所选客户端的配置文档导入订阅信息，完成连接后即可使用加速服务。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "梦兰网络加速器",
+          "AI_FAQ_ANSWER_1": "基础版适合个人日常浏览与轻度流媒体，每月 100GB 流量、支持 3 台设备；若需要更多流量和专线优化，可选择旗舰版。",
+          "AI_FAQ_ANSWER_2": "在套餐有效期内，设备数量按所选档位计算：基础版 3 台、旗舰版 5 台、团队版 20 台。超出时可升级套餐或减少同时在线设备。",
+          "AI_FAQ_ANSWER_3": "月付适合短期试用，年付价格更低。基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，长期使用可按年支付节省费用。",
+          "AI_FAQ_ANSWER_4": "先确认设备系统，再选择对应客户端，将订阅链接导入客户端后更新节点并连接。不同客户端的导入方式可参考各自文档说明。",
+          "AI_FAQ_ANSWER_5": "旗舰版面向对延迟敏感的场景，提供 IPLC 专线游戏加速优化；团队版提供 VIP 专属高带宽节点，可按团队网络环境选择。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版怎么选？",
+          "AI_FAQ_QUESTION_2": "套餐支持多少台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_4": "如何为设备配置订阅？",
+          "AI_FAQ_QUESTION_5": "哪个套餐适合游戏或团队使用？",
+          "AI_FAQ_TITLE": "套餐常见疑问"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "mquqqo.cn",
+    "host": "mquqqo.cn"
+  },
+  "file_hashes": {
+    "index.html": "0c48960b3272d4ed308bce5052b4e8f398d6f58db0136c8ef8799149e64c0637",
+    "sitemap.xml": "306f1b64b31fe92bb5a735ae9c68a6200cb55af207c8ec699428a79ebb0dbb9e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2949b6f7c1a0e8b9b452484cd84a9fcafc64f5b275980d6ccbf38e1d5dadb320",
+    "robots.txt": "60980c4c0099187ddc7d341379166e2393d1d30f188eaf6c756d8751b4ab425d",
+    "9cff28c75f6ffc336a4c0b802abed51a.txt": "11435b3b89314c4a5be295917b844df663a1ce527355e2f7da52a9c57ee2b074"
+  },
+  "revision": "8951e7d5f6446ca0422d0f8415bac9b5c418e061aa103ec48bdf3eba09fa4462"
+}
